@@ -1,7 +1,7 @@
 {
-  "version": "3.12.0",
-  "build": "92",
-  "notes": "- 优化漫画和小说的沉浸阅读，状态胶囊随阅读位置短暂浮现并自动隐藏，支持居中或左右分列，阅读位置、时间和电量可分别开关。\n- 新增规则源验证码控件定位，支持读取规则脚本指定的输入框或页面位置，仅在遇到站点验证时打开面板，手动完成后自动返回并继续搜索或选集。",
-  "installURL": "itms-services://?action=download-manifest&url=https://www.pgyer.com/app/plist/31c1b9075b8fb9890c6f04e6c49af2aa",
-  "publishedAt": "2026-11-30T09:00:11.091Z"
+  "version": "3.13.0",
+  "build": "93",
+  "notes": "- 优化 iOS 26 阅读界面，漫画与小说共用系统导航栏和悬浮玻璃工具岛，点当前位置展开进度，阅读设置全屏打开，无法读取电量时状态胶囊显示 100%。\n\n- 新增 Venera 漫画源，可从文件或网址导入规则，搜索作品、选择章节后使用原有阅读器翻页；提供 xkcd 和 MangaDex 规则入口。\n\n- 优化漫画右起阅读的进度滑杆与翻页按钮，漫画和小说打开目录时自动定位到正在阅读的页或章节。",
+  "installURL": "itms-services://?action=download-manifest&url=https://www.pgyer.com/app/plist/7f0c7cdf7d52d705b7c12d8800eae643",
+  "publishedAt": "2026-11-30T14:45:40.149Z"
 }

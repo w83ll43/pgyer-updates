@@ -1,7 +1,7 @@
 {
-  "version": "3.13.0",
-  "build": "93",
-  "notes": "- 优化 iOS 26 阅读界面，漫画与小说共用系统导航栏和悬浮玻璃工具岛，点当前位置展开进度，阅读设置全屏打开，无法读取电量时状态胶囊显示 100%。\n\n- 新增 Venera 漫画源，可从文件或网址导入规则，搜索作品、选择章节后使用原有阅读器翻页；提供 xkcd 和 MangaDex 规则入口。\n\n- 优化漫画右起阅读的进度滑杆与翻页按钮，漫画和小说打开目录时自动定位到正在阅读的页或章节。",
-  "installURL": "itms-services://?action=download-manifest&url=https://www.pgyer.com/app/plist/7f0c7cdf7d52d705b7c12d8800eae643",
-  "publishedAt": "2026-11-30T14:45:40.149Z"
+  "version": "3.14.0",
+  "build": "94",
+  "notes": "- 新增 MangaDex、xkcd 中文翻譯、Pepper&Carrot、Dinosaur Comics 和 CommitStrip，漫画源首次打开即可使用。\n- 优化作品搜索，默认按作品名搜索 MangaDex，xkcd 支持按标题、期号查找或留空查看最新一期。\n- 优化规则导入入口，阅读器起始页和正文的打开菜单都能直接从网址或本地 JS 文件新增规则源。",
+  "installURL": "itms-services://?action=download-manifest&url=https://www.pgyer.com/app/plist/e81f8fda9dfdc0eef9fdc9d94840824c",
+  "publishedAt": "2026-11-30T15:31:52.173Z"
 }

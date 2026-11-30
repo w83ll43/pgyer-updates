@@ -1,7 +1,7 @@
 {
-  "version": "3.10.2",
-  "build": "90",
-  "notes": "- 优化首页工具卡片、系统标题和各页面的大字排版，收小图标与输入框。\n- 优化业务半屏与撤销按钮，移除收藏、管理和工具页里重复的操作说明。\n- 修复局域网大文件导入卡顿、S3 删除反馈及远程文件续传状态异常。\n- 修复播放器离线队列、一起看建房及工具箱偏好恢复问题。\n- 修复 JSON 与 CSV 长整数精度、XML 空白文本、毫秒时间戳和权限命令生成问题。",
-  "installURL": "itms-services://?action=download-manifest&url=https://www.pgyer.com/app/plist/48cf556a46b64e9ffffa417d9d243a1c",
-  "publishedAt": "2026-11-29T14:57:01.217Z"
+  "version": "3.11.0",
+  "build": "91",
+  "notes": "- 新增播放器规则源 API 搜索与选集，支持混合 XPath、JSON 线路及站点内手动验证。\n- 新增按作品排列线路、预下载下一集、HLS 画质上限与直播或下载失败自动换线，修复 MP4 续传完成状态。\n- 修复 Swift 6.4.1 构建在 iPadOS 18 启动时对新版并发库符号的依赖。\n- 优化首页滚动标题、收藏与表单字号，并支持在 App 内单独设置字体大小。\n- 新增盲水印管理与生成记录预览，生成和读取可分别选择模型。",
+  "installURL": "itms-services://?action=download-manifest&url=https://www.pgyer.com/app/plist/f73280179ea61a6f3b8b1c2d35f628be",
+  "publishedAt": "2026-11-30T03:24:15.987Z"
 }

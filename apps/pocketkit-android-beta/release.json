@@ -1,8 +1,8 @@
 {
   "platform": "android",
   "packageName": "app.pocketkit.android.beta",
-  "versionName": "2.9.0",
-  "versionCode": 19,
+  "versionName": "2.10.0",
+  "versionCode": 20,
   "installURL": "https://www.pgyer.com/shiqi-android-2",
-  "notes": "- 新增播放器磁力搜索，可通过自己的 TorrServer 按作品名和集数查找资源。\n- 新增磁力链接解析，可从种子内选择 MP4、M4V 或 MOV 文件直接播放。\n- 新增磁力视频分文件续播，同一种子的不同文件分别保留观看进度。"
+  "notes": "- 新增在线匹配弹幕，可在播放时按作品搜索、筛选剧集并叠加到当前视频。\n- 新增第三方弹幕源管理，支持弹弹play 官方服务和兼容服务，可选择默认来源和配置签名凭证。\n- 优化弹幕来源管理，同一来源的同一集重新匹配时更新原轨道，保留开关和时间偏移。"
 }

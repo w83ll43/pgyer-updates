@@ -1,8 +1,8 @@
 {
   "platform": "android",
   "packageName": "app.pocketkit.android.beta",
-  "versionName": "2.10.0",
-  "versionCode": 20,
+  "versionName": "2.11.0",
+  "versionCode": 21,
   "installURL": "https://www.pgyer.com/shiqi-android-2",
-  "notes": "- 新增在线匹配弹幕，可在播放时按作品搜索、筛选剧集并叠加到当前视频。\n- 新增第三方弹幕源管理，支持弹弹play 官方服务和兼容服务，可选择默认来源和配置签名凭证。\n- 优化弹幕来源管理，同一来源的同一集重新匹配时更新原轨道，保留开关和时间偏移。"
+  "notes": "- 新增播放器离线下载，可批量保存视频直链与 HLS 点播，重开播放器后继续下载并离线播放。\n- 新增动漫分线路选集与批量下载，支持倒序、记住线路及预下载下一集。\n- 优化播放器的打开视频、播放列表、播放信息和手势面板，可设置启动全屏、暂停时逐帧按钮和常驻进度条。"
 }

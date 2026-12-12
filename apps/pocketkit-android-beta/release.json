@@ -1,8 +1,8 @@
 {
   "platform": "android",
   "packageName": "app.pocketkit.android.beta",
-  "versionName": "2.8.0",
-  "versionCode": 18,
+  "versionName": "2.9.0",
+  "versionCode": 19,
   "installURL": "https://www.pgyer.com/shiqi-android-2",
-  "notes": "- 新增点播播放策略，可选单次播放、顺序连播、单个循环或循环队列，并可设置片头与片尾的跳过秒数。\n- 优化横屏播放器，调整返回、播放和侧边按钮，底栏可直接输入弹幕、切换画面和打开播放列表。\n- 新增本地点播暂停后逐帧查看，支持将当前视频画面保存为 PNG。\n- 新增画面旋转、水平与垂直翻转，以及左右边缘双击分别设置快退、快进时长。\n- 优化打开视频和倍速面板，可分别选择固定播放速度与长按临时倍速。"
+  "notes": "- 新增播放器磁力搜索，可通过自己的 TorrServer 按作品名和集数查找资源。\n- 新增磁力链接解析，可从种子内选择 MP4、M4V 或 MOV 文件直接播放。\n- 新增磁力视频分文件续播，同一种子的不同文件分别保留观看进度。"
 }
